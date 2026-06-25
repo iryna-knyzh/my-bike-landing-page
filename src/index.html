@@ -1,13 +1,334 @@
-<!DOCTYPE html>
-<html lang="en">
+<!-- #region head -->
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miami</title>
-    <link rel="stylesheet" href="./styles/main.scss">
-    <script src="scripts/main.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link rel="icon" type="image/png"
+    href="images/icons/favicon.png">
+    <title>MyBike</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="./styles/main.scss"
+    />
+    <script
+      src="scripts/main.js"
+      defer
+    ></script>
   </head>
-  <body>
-    <h1>Landing Page</h1>
+  <!-- #endregion  -->
+  <body class="page__body">
+    <!-- #region header + menu -->
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar" id="top-bar">
+            <a href="#top-bar" class="top-bar__logo-link">
+              <img
+                src="images/logo_default.png"
+                alt="MyBike logo"
+                class="top-bar__logo"
+              />
+            </a>
+            <div class="top-bar__icons">
+              <span class="top-bar__icons__phone">+1 234 555-55-55</span>
+              <a
+                href="tel:+1 234 555-55-55"
+                class="icon icon--phone"
+              ></a>
+              <a
+                href="#menu"
+                class="icon icon--menu"
+              ></a>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <h1 class="header__title">Take the Streets</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside
+      class="menu page__menu"
+      id="menu"
+    >
+      <div class="container">
+        <div class="top-bar page__menu__top">
+          <a href="#">
+            <img
+              src="images/logo_menu.png"
+              alt="MyBike logo"
+              class="top-bar__logo"
+            />
+          </a>
+          <a
+            href="#"
+            class="icon icon--close"
+          ></a>
+        </div>
+        <div class="menu__bottom">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#top-bar"
+                >
+                  Home
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#move-free"
+                >
+                  About Us
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#compare-bikes"
+                >
+                  Compare Bikes
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#details"
+                >
+                  Details
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#contact-us"
+                >
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <a
+            href="#tel:+1 234 5555-55-55"
+            class="menu__phone-number"
+          >
+            +1 234 5555-55-55
+          </a>
+          <a
+            href="#tel:+1 234 5555-55-55"
+            class="menu__book-a-ride"
+          >
+            Book a test ride
+          </a>
+        </div>
+      </div>
+    </aside>
+    <!-- #endregion  -->
+    <main class="main">
+      <div class="container">
+        <div class="main__content">
+          <section
+            class="move-free"
+            id="move-free"
+          >
+            <h2 class="move-free__title section-title section-title--aligh--left">Move free</h2>
+            <p class="move-free__description">Shift your ride, not gears. Find the fastest way to move in the city as the bike adapts intuitively to power the speed you need.</p>
+          </section>
+          <section
+            class="compare-bikes"
+            id="compare-bikes"
+          >
+            <h2 class="section-title">Compare Bikes</h2>
+            <div class="products">
+              <article class="products__product">
+                <img
+                src="images/products/Sporty 4.png"
+                alt="Sporty 4"
+                class="products__product__photo"
+                >
+                <h3 class="products__product__title">Sporty 4</h3>
+                <p class="products__product__description">The iconic frame brought to a new performance height as a sporty, active ride.</p>
+                <p class="products__product__price">$ 2 590</p>
+              </article>
+              <article class="products__product">
+                <img
+                src="images/products/Ride in town ST.png"
+                alt="Ride in town ST"
+                class="products__product__photo"
+                >
+                <h3 class="products__product__title">Ride in town ST</h3>
+                <p class="products__product__description">An open frame for an upright riding position as the most comfortable ride in town.</p>
+                <p class="products__product__price">$ 2 590</p>
+              </article>
+              <article class="products__product">
+                <img
+                src="images/products/Agile ride 3.png"
+                alt="Agile ride 3"
+                class="products__product__photo"
+                >
+                <h3 class="products__product__title">Agile ride 3</h3>
+                <p class="products__product__description">The lightweight frame that has earned its street tread as a sleek, agile ride.</p>
+                <p class="products__product__price">$ 2 090</p>
+              </article>
+            </div>
+          </section>
+          <section
+            class="details"
+            id="details"
+          >
+            <h2 class="section-title">The Details</h2>
+
+            <div class="details__wrapper">
+              <article class="detail">
+                <div class="detail__photos">
+                  <a href="#" class="detail__link detail__link--wide">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Auto Unlock.png"
+                    alt="Auto Unlock"
+                    >
+                  </a>
+                  <a href="#" class="detail__link detail__link--square">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Auto Unlock--square.png"
+                    alt="Auto Unlock"
+                    >
+                  </a>
+                </div>
+
+                <h3 class="detail__title">Auto Unlock</h3>
+                <p class="detail__description">The app senses when you're nearby to unlock automatically. GPS tracking so you know where your bike is and can track it anytime.</p>
+              </article>
+              <article class="detail">
+                <div class="detail__photos">
+                  <a href="#" class="detail__link detail__link--wide">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Range & Integrated lights.png"
+                    alt="Range & Integrated lights"
+                    >
+                  </a>
+                  <a href="#" class="detail__link detail__link--square">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Range & Integrated lights--square.png"
+                    alt="Range & Integrated lights"
+                    >
+                  </a>
+                </div>
+                <h3 class="detail__title">Range & Integrated lights</h3>
+                <p class="detail__description">The removable battery has up to 70km battery autonomy and weighs only 2.4 kg. Lights integrated into the frame give you always-on visibility day and night.</p>
+
+              </article>
+              <article class="detail">
+                <div class="detail__photos">
+                  <a href="#" class="detail__link detail__link--square">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Hydraulic disc brakes & Lightweight--square.png"
+                    alt="Hydraulic disc brakes & Lightweight"
+                    >
+                  </a>
+                  <a href="#" class="detail__link detail__link--wide">
+                    <img
+                    class="detail__photo"
+                    src="images/details/Hydraulic disc brakes & Lightweight.png"
+                    alt="Hydraulic disc brakes & Lightweight"
+                    >
+                  </a>
+                </div>
+
+                <h3 class="detail__title">Hydraulic disc brakes & Lightweight</h3>
+                <p class="detail__description">Brakes with total stopping power the second you make contact. The removable battery has up to 70km battery autonomy and weighs only 2.4 kg. Lights integrated into the frame give you always-on visibility day and night.</p>
+              </article>
+              <div class="details__button">
+                <a href="#" class="details__link primary-button">Explore</a>
+              </div>
+            </div>
+
+          </section>
+          <section
+            class="contact-us"
+            id="contact-us"
+          >
+            <h2 class="section-title">Contact us</h2>
+            <div class="contact-us__wrapper">
+              <form
+              class="contact-us__form"
+              action="#"
+              onsubmit="this.reset(); return false;"
+              >
+                <input name="name" type="text"
+                class="contact-us__form__input"
+                placeholder="Name"
+                required>
+                <input name="email" type="email"
+                class="contact-us__form__input"
+                placeholder="Email"
+                required>
+                <textarea name="message"
+                class="contact-us__form__input contact-us__form__textarea"
+                placeholder="Message"
+                required></textarea>
+                <button type="submit"
+                class="contact-us__form__link primary-button">
+                Send
+                </button>
+              </form>
+              <section class="contact-us__info">
+                <p class="contact-us__info__title">Phone</p>
+                <p class="contact-us__info__data">
+                  <a href="tel:+1 234 555-55-55"
+                  class="contact-us__info__link"
+                  >+1 234 5555-55-55</a>
+                </p>
+
+                <p class="contact-us__info__title">Email</p>
+                <p class="contact-us__info__data">
+                  <a href="mailto:hello@miami.com"
+                  class="contact-us__info__link"
+                  >hello@miami.com</a>
+                </p>
+
+                <p class="contact-us__info__title">Address</p>
+                <p class="contact-us__info__data">
+                  <a href="https://maps.app.goo.gl/avg8nfr9FDom7VnS8"
+                  target="_blank"
+                  class="contact-us__info__link"
+                  >
+                    400 first ave.<br>suite 700<br>Minneapolis, MN 55401
+                  </a>
+                </p>
+              </section>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer"></footer>
   </body>
 </html>
